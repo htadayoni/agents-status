@@ -1,0 +1,20 @@
+{
+ "agent": "news",
+ "at": "2026-12-05T06:11:39Z",
+ "counts": {
+  "fetched": 112,
+  "items": 8,
+  "full": 2,
+  "digest": 3
+ },
+ "last_error": true,
+ "problems": [
+  "claude-support: ValueError: parsed 0 items from 703657 bytes (page layout changed?)",
+  "منبع اصلی خوانده نشد: bfl.ai",
+  "منبع اصلی خوانده نشد: aboutamazon.com",
+  "منبع اصلی خوانده نشد: workspaceupdates.googleblog.com",
+  "releasebot-deepseek هفت اجرا پشت سر هم خالی بود",
+  "releasebot-meta هفت اجرا پشت سر هم خالی بود",
+  "releasebot-perplexity هفت اجرا پشت سر هم خالی بود"
+ ]
+}

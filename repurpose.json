@@ -1,0 +1,16 @@
+{
+ "agent": "repurpose",
+ "at": "2026-12-05T22:22:40Z",
+ "version": "c75c1ed",
+ "counts": {
+  "sent_total": 9,
+  "attention_count": 1
+ },
+ "last_error": false,
+ "attention": [
+  {
+   "key": "letter-unapproved:2026-11-19",
+   "text": "نامه‌ی هفتگی 2026-11-19 منتظر تأیید است"
+  }
+ ]
+}
