@@ -1,0 +1,20 @@
+{
+ "agent": "pejvak",
+ "at": "2026-12-12T15:34:11Z",
+ "version": "adac884",
+ "counts": {
+  "open": 1,
+  "last_ok": {
+   "bale": "2026-12-05T16:00:25Z",
+   "rubika": "2026-12-05T16:00:24Z",
+   "eitaa": "2026-12-05T16:05:31Z"
+  }
+ },
+ "last_error": false,
+ "attention": [
+  {
+   "key": "partial:eitaa",
+   "text": "Pejvak: ۱ پست نیمه‌کاره به ایتا رفت"
+  }
+ ]
+}

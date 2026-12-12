@@ -1,0 +1,23 @@
+{
+ "agent": "news",
+ "at": "2026-12-12T06:13:31Z",
+ "counts": {
+  "fetched": 109,
+  "items": 9,
+  "full": 2,
+  "digest": 5
+ },
+ "last_error": true,
+ "problems": [
+  "claude-support: ValueError: parsed 0 items from 766224 bytes (page layout changed?)",
+  "منبع اصلی خوانده نشد: support.google.com",
+  "منبع اصلی خوانده نشد: workspaceupdates.googleblog.com",
+  "منبع اصلی خوانده نشد: developers.openai.com",
+  "منبع اصلی خوانده نشد: www.perplexity.ai",
+  "fetch error: claude-support",
+  "claude-support هفت اجرا پشت سر هم خالی بود",
+  "releasebot-deepseek هفت اجرا پشت سر هم خالی بود",
+  "releasebot-perplexity هفت اجرا پشت سر هم خالی بود",
+  "releasebot-xai هفت اجرا پشت سر هم خالی بود"
+ ]
+}

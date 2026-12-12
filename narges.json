@@ -1,0 +1,29 @@
+{
+ "agent": "narges",
+ "at": "2026-12-12T15:35:40Z",
+ "version": "2de086d3a",
+ "started_at": "2026-12-10T06:31:20Z",
+ "pull": {
+  "ok": true,
+  "at": "2026-12-12T15:35:40Z",
+  "failures": 0
+ },
+ "update": {
+  "result": "none",
+  "at": null,
+  "files": []
+ },
+ "counts": {
+  "messages_24h": 0,
+  "open_handoffs": 9
+ },
+ "last_error": {
+  "at": "2026-12-12T01:10:52Z",
+  "where": "aiogram.dispatcher"
+ },
+ "server": {
+  "disk_free_gb": 79.9,
+  "disk_free_pct": 78,
+  "mem_free_pct": 68
+ }
+}

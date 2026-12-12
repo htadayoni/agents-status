@@ -1,0 +1,30 @@
+{
+ "agent": "ashkan",
+ "at": "2026-12-12T15:37:16Z",
+ "levels": {
+  "kourosh": "green",
+  "narges": "green",
+  "comments": "green",
+  "planner": "green",
+  "radar": "green",
+  "news": "orange",
+  "repurpose": "green",
+  "pejvak": "green",
+  "bardia": "green",
+  "panel": "green",
+  "plan": "green"
+ },
+ "reasons": {
+  "kourosh": "last heartbeat 3 min ago",
+  "narges": "last heartbeat 2 min ago",
+  "comments": "last heartbeat 3 min ago",
+  "planner": "last heartbeat 8 h ago",
+  "radar": "last heartbeat 8 h ago",
+  "news": "10 problem(s) in its last run: claude-support: ValueError: parsed 0 items from 766224 bytes (page layout changed?)",
+  "repurpose": "last heartbeat 6 min ago",
+  "pejvak": "last heartbeat 3 min ago",
+  "bardia": "last heartbeat 1 min ago",
+  "panel": "healthz 200",
+  "plan": "every job that tried could read it"
+ }
+}
