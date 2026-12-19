@@ -1,0 +1,18 @@
+{
+ "agent": "news",
+ "at": "2026-12-19T06:13:50Z",
+ "counts": {
+  "fetched": 141,
+  "items": 10,
+  "full": 3,
+  "digest": 3
+ },
+ "last_error": true,
+ "problems": [
+  "claude-support: ValueError: parsed 0 items from 845343 bytes (page layout changed?)",
+  "منبع اصلی خوانده نشد: research.meta.ai",
+  "منبع اصلی خوانده نشد: hermesagent.com",
+  "منبع اصلی خوانده نشد: thinkingmachines.ai",
+  "claude-support هفت اجرا پشت سر هم خالی بود"
+ ]
+}

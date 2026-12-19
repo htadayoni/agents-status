@@ -1,0 +1,16 @@
+{
+ "agent": "repurpose",
+ "at": "2026-12-19T15:07:06Z",
+ "version": "4f845b9",
+ "counts": {
+  "sent_total": 10,
+  "attention_count": 1
+ },
+ "last_error": false,
+ "attention": [
+  {
+   "key": "awaiting:2026-12-19",
+   "text": "پست انتشار ویدیوی 2026-12-19 منتظر تأیید ✅ است"
+  }
+ ]
+}
