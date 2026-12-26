@@ -1,0 +1,16 @@
+{
+ "agent": "repurpose",
+ "at": "2026-12-26T21:00:51Z",
+ "version": "4f845b9",
+ "counts": {
+  "sent_total": 12,
+  "attention_count": 1
+ },
+ "last_error": false,
+ "attention": [
+  {
+   "key": "no-draft:2026-12-26",
+   "text": "برای ویدیوی 2026-12-26 پیش‌نویس پست تلگرام ساخته نشده"
+  }
+ ]
+}

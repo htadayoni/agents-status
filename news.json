@@ -1,0 +1,21 @@
+{
+ "agent": "news",
+ "at": "2026-12-26T06:11:56Z",
+ "counts": {
+  "fetched": 27,
+  "items": 5,
+  "full": 0,
+  "digest": 1
+ },
+ "last_error": true,
+ "problems": [
+  "claude-support: ValueError: parsed 0 items from 868783 bytes (page layout changed?)",
+  "منبع اصلی خوانده نشد: www.fermionresearch.com",
+  "منبع اصلی خوانده نشد: help.openai.com",
+  "منبع اصلی خوانده نشد: www.rechtspraak.nl",
+  "claude-support هفت اجرا پشت سر هم خالی بود",
+  "releasebot-deepseek هفت اجرا پشت سر هم خالی بود",
+  "releasebot-notion هفت اجرا پشت سر هم خالی بود",
+  "rundown سه اجرا پشت سر هم خالی بود"
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "agent": "pejvak",
+ "at": "2026-12-26T21:05:39Z",
+ "version": "adac884",
+ "counts": {
+  "open": 3,
+  "last_ok": {
+   "bale": "2026-12-22T17:39:10Z",
+   "rubika": "2026-12-22T17:39:10Z",
+   "eitaa": "2026-12-22T16:31:46Z"
+  }
+ },
+ "last_error": false,
+ "attention": [
+  {
+   "key": "send:rubika",
+   "text": "Pejvak: ۱ پست به روبیکا نرسید"
+  },
+  {
+   "key": "partial:eitaa",
+   "text": "Pejvak: ۱ پست نیمه‌کاره به ایتا رفت"
+  },
+  {
+   "key": "delete:eitaa",
+   "text": "Pejvak: ۱ پست در ایتا پاک نشد"
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "agent": "narges",
+ "at": "2026-12-26T21:01:25Z",
+ "version": "31b382cff",
+ "started_at": "2026-12-26T06:44:59Z",
+ "pull": {
+  "ok": true,
+  "at": "2026-12-26T21:01:25Z",
+  "failures": 0
+ },
+ "update": {
+  "result": "none",
+  "at": null,
+  "files": []
+ },
+ "counts": {
+  "messages_24h": 3,
+  "open_handoffs": 14
+ },
+ "last_error": {
+  "at": "2026-12-26T08:01:49Z",
+  "where": "narges.brain"
+ },
+ "server": {
+  "disk_free_gb": 80.3,
+  "disk_free_pct": 78,
+  "mem_free_pct": 66
+ }
+}
