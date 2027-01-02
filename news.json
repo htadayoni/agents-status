@@ -1,0 +1,24 @@
+{
+ "agent": "news",
+ "at": "2027-01-01T06:12:25Z",
+ "counts": {
+  "fetched": 65,
+  "items": 6,
+  "full": 0,
+  "digest": 3
+ },
+ "last_error": true,
+ "problems": [
+  "claude-support: ValueError: parsed 0 items from 868783 bytes (page layout changed?)",
+  "منبع اصلی خوانده نشد: spacexsi.com",
+  "منبع اصلی خوانده نشد: www.qwencloud.com",
+  "منبع اصلی خوانده نشد: www.zoho.com",
+  "منبع اصلی خوانده نشد: alphasignal.ai",
+  "claude-platform هفت اجرا پشت سر هم خالی بود",
+  "claude-support هفت اجرا پشت سر هم خالی بود",
+  "releasebot-mistral هفت اجرا پشت سر هم خالی بود",
+  "releasebot-notion هفت اجرا پشت سر هم خالی بود",
+  "releasebot-perplexity هفت اجرا پشت سر هم خالی بود",
+  "releasebot-xai هفت اجرا پشت سر هم خالی بود"
+ ]
+}

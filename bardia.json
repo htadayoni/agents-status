@@ -1,0 +1,10 @@
+{
+ "agent": "bardia",
+ "at": "2027-01-02T20:00:08Z",
+ "counts": {
+  "approved": 15,
+  "story": 27,
+  "building": 4,
+  "posted": 14
+ }
+}
